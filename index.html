@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NuroX — "Nurox helps Matric & O/A Level students learn faster with AI summaries, simple explanations, and smart planners.</title>
+  <meta name="description" content="AI summaries, concept explanations, and smart study plans for Matric & O/A Levels." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Feel free to swap fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header class="container header">
+    <a class="logo" href="#">StudySense</a>
+
+    <button id="mobileMenuBtn" class="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav id="nav" class="nav">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn--sm" href="#get-started">Get Started</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <h1>Master Matric & O/A Levels with AI</h1>
+        <p>Understand tough concepts, get chapter summaries, and follow a smart study plan—personalized for your exams.</p>
+        <div class="hero__actions">
+          <a href="#get-started" class="btn">Start Free</a>
+          <a href="#features" class="btn btn--ghost">See Features</a>
+        </div>
+        <ul class="hero__bullets">
+          <li>✔ AI topic summaries</li>
+          <li>✔ Past paper practice & MCQs</li>
+          <li>✔ Daily/weekly study planner</li>
+        </ul>
+      </div>
+      <div class="hero__mock">
+        <!-- Replace with an image if you want -->
+        <div class="mock-card">
+          <h3>Today’s Plan</h3>
+          <ul>
+            <li>Physics: Waves (20 min)</li>
+            <li>Chemistry: Stoichiometry (25 min)</li>
+            <li>Math: Quadratics MCQs (15 min)</li>
+          </ul>
+          <button class="btn btn--sm">Generate Plan</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section">
+    <div class="container">
+      <h2 class="section__title">Everything you need to study smarter</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Concept Simplifier</h3>
+          <p>Break down complex topics into simple, exam-ready explanations.</p>
+        </div>
+        <div class="card">
+          <h3>Smart Summaries</h3>
+          <p>Get concise chapter summaries tailored to your syllabus.</p>
+        </div>
+        <div class="card">
+          <h3>Time Planner</h3>
+          <p>Daily/weekly study plans that adapt to your pace and schedule.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="section section--alt">
+    <div class="container">
+      <h2 class="section__title">Simple pricing</h2>
+      <div class="pricing">
+        <div class="price-card">
+          <h3>Free</h3>
+          <p class="price">$0</p>
+          <ul>
+            <li>Daily summaries (limited)</li>
+            <li>Basic Q&A</li>
+            <li>Community access</li>
+          </ul>
+          <button class="btn btn--block">Try Free</button>
+        </div>
+        <div class="price-card price-card--highlight">
+          <h3>Premium</h3>
+          <p class="price">$7.99/mo</p>
+          <ul>
+            <li>Unlimited AI assistance</li>
+            <li>Custom study plans</li>
+            <li>Past paper analysis</li>
+            <li>Priority support</li>
+          </ul>
+          <button class="btn btn--block">Go Premium</button>
+        </div>
+        <div class="price-card">
+          <h3>Teams</h3>
+          <p class="price">Custom</p>
+          <ul>
+            <li>Schools & tuition centers</li>
+            <li>Centralized admin</li>
+            <li>Analytics & reports</li>
+          </ul>
+          <button class="btn btn--block">Contact Sales</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="container">
+      <h2 class="section__title">Frequently asked questions</h2>
+      <div class="faq">
+        <details>
+          <summary>Does this follow my board syllabus?</summary>
+          <p>Yes, we support Matric and Cambridge O/A Levels, with content mapped to exam objectives.</p>
+        </details>
+        <details>
+          <summary>Can I cancel anytime?</summary>
+          <p>Absolutely. Premium is month-to-month and you can cancel from your account settings.</p>
+        </details>
+        <details>
+          <summary>Is my data private?</summary>
+          <p>We follow strict privacy practices and never sell your data. See our Privacy Policy for details.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section id="get-started" class="section section--cta">
+    <div class="container cta">
+      <div>
+        <h2>Ready to study smarter?</h2>
+        <p>Enter your email to get early access and sample notes.</p>
+      </div>
+      <form id="signupForm" class="cta__form" novalidate>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        <button class="btn" type="submit">Get Access</button>
+        <small id="formMsg" class="form-msg" role="status" aria-live="polite"></small>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <p>© <span id="year"></span> StudySense. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
