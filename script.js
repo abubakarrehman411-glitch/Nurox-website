@@ -18,11 +18,15 @@ const form = document.getElementById('signupForm');
 const emailInput = document.getElementById('email');
 const formMsg = document.getElementById('formMsg');
 
+function isValidEmail(email) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+}
+
 if (form) {
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const email = emailInput.value.trim();
-    const valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    const valid = isValidEmail(email);
 
     if (!valid) {
       formMsg.textContent = 'Please enter a valid email address.';
@@ -35,4 +39,4 @@ if (form) {
     formMsg.style.color = '#8ee49b';
     form.reset();
   });
-  }
+}
