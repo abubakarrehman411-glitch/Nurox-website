@@ -62,12 +62,16 @@ body {
 .section--alt { background: rgba(255,255,255,0.02); }
 .section__title { font-size: clamp(24px, 4.5vw, 34px); margin: 0 0 24px; }
 
-.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.card {
+/* Shared Utilities */
+.panel {
   background: linear-gradient(180deg, #141a2f, #0f1426);
   border: 1px solid #1f2642;
   border-radius: 16px;
   padding: 18px;
+}
+
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.card {
   transition: transform .2s, box-shadow .2s, border-color .2s;
 }
 .card:hover {
@@ -94,11 +98,7 @@ body {
 .btn--sm { padding: 8px 12px; font-size: 14px; }
 
 /* Pricing */
-.pricing { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .price-card {
-  background: linear-gradient(180deg, #141a2f, #0f1426);
-  border: 1px solid #1f2642;
-  border-radius: 16px;
   padding: 20px;
 }
 .price-card--highlight {
@@ -109,8 +109,6 @@ body {
 
 /* FAQ */
 .faq details {
-  background: linear-gradient(180deg, #141a2f, #0f1426);
-  border: 1px solid #1f2642;
   border-radius: 12px;
   padding: 14px 16px; margin-bottom: 12px;
 }
@@ -137,7 +135,6 @@ body {
 @media (max-width: 900px) {
   .hero__grid { grid-template-columns: 1fr; }
   .grid-3 { grid-template-columns: 1fr; }
-  .pricing { grid-template-columns: 1fr; }
   .cta { grid-template-columns: 1fr; }
   .nav { display: none; position: absolute; top: 64px; right: 4vw; background: #0f1426; border: 1px solid #1f2642; border-radius: 12px; padding: 12px; flex-direction: column; min-width: 220px; }
   .hamburger { display: inline-block; }
