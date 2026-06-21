@@ -5,10 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>NuroX — "Nurox helps Matric & O/A Level students learn faster with AI summaries, simple explanations, and smart planners.</title>
   <meta name="description" content="AI summaries, concept explanations, and smart study plans for Matric & O/A Levels." />
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self';
+                 style-src  'self' https://fonts.googleapis.com;
+                 font-src   'self' https://fonts.gstatic.com;
+                 connect-src 'self';
+                 img-src    'self' data:;
+                 frame-ancestors 'none';" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <link rel="stylesheet" href="styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Feel free to swap fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -148,8 +155,8 @@
         <h2>Ready to study smarter?</h2>
         <p>Enter your email to get early access and sample notes.</p>
       </div>
-      <form id="signupForm" class="cta__form" novalidate>
-        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+      <form id="signupForm" class="cta__form">
+        <input type="email" id="email" name="email" placeholder="you@example.com" required maxlength="254" autocomplete="email" />
         <button class="btn" type="submit">Get Access</button>
         <small id="formMsg" class="form-msg" role="status" aria-live="polite"></small>
       </form>
